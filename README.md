@@ -23,7 +23,7 @@ visibilidad), modelo y decodificador (`problem.py`) y Pareto/hipervolumen
 
 ## Ejecución (Windows, macOS y Linux)
 
-Requisitos: **Python 3.9 o superior** (probado con 3.13). Solo se usa la
+Requisitos: **Python 3.10 o superior** (probado con 3.13). Solo se usa la
 biblioteca estándar; `matplotlib` (gráficas) y `pytest` (pruebas) son las
 únicas dependencias. No hace falta `make`.
 
