@@ -1,0 +1,17 @@
+$ python -m experiments.analyze
+N=10  |unión|=14
+   bb t=0.536±0.005s HVrel=1.000±0.000 div=0.819 |F|=14.0 mem=0.023MB complete=True en_unión=14
+  geo t=0.024±0.000s HVrel=0.461±0.000 div=0.765 |F|=4.0 mem=0.003MB complete=True en_unión=1
+   sa t=0.569±0.017s HVrel=0.999±0.001 div=0.827 |F|=13.6 mem=0.008MB complete=True en_unión=14
+N=15  |unión|=4
+   bb t=20.016±0.005s HVrel=1.000±0.000 div=0.671 |F|=4.0 mem=0.038MB complete=False en_unión=4
+  geo t=0.087±0.001s HVrel=0.030±0.000 div=0.760 |F|=4.0 mem=0.004MB complete=True en_unión=0
+   sa t=1.042±0.031s HVrel=0.998±0.004 div=0.694 |F|=3.8 mem=0.009MB complete=True en_unión=4
+N=20  |unión|=10
+   bb t=20.006±0.006s HVrel=0.522±0.000 div=0.364 |F|=15.0 mem=0.064MB complete=False en_unión=0
+  geo t=0.247±0.005s HVrel=0.897±0.000 div=0.650 |F|=2.0 mem=0.004MB complete=True en_unión=2
+   sa t=1.800±0.032s HVrel=0.939±0.030 div=0.366 |F|=7.4 mem=0.009MB complete=True en_unión=10
+N=25  |unión|=18
+   bb t=20.015±0.005s HVrel=0.411±0.001 div=0.664 |F|=38.0 mem=0.107MB complete=False en_unión=0
+  geo t=0.451±0.038s HVrel=0.981±0.000 div=0.231 |F|=4.0 mem=0.005MB complete=True en_unión=3
+   sa t=2.855±0.075s HVrel=0.864±0.042 div=0.641 |F|=17.2 mem=0.010MB complete=True en_unión=15
